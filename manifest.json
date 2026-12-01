@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"WebShield Core","version":"0.1.0","description":"Local URL checks; not a safety guarantee.","permissions":["activeTab"],"action":{"default_popup":"popup.html"}}
